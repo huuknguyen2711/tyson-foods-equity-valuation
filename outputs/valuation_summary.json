@@ -1,0 +1,18 @@
+{
+  "company": "Tyson Foods",
+  "ticker": "TSN",
+  "recommendation": "Buy",
+  "current_stock_price": 61.24,
+  "target_price": 95.17410960167317,
+  "implied_upside_percent": 55.411674725135796,
+  "base_case_wacc_percent": 7.04,
+  "average_wacc_percent": 7.043672204011932,
+  "long_term_growth_percent": 1.0,
+  "enterprise_value_millions": 42406.867546053174,
+  "implied_equity_value_millions": 33869.08416629544,
+  "scenario_prices": {
+    "bear_case": 81.82468938356625,
+    "base_case": 95.17410960167317,
+    "bull_case": 126.22474341295272
+  }
+}
