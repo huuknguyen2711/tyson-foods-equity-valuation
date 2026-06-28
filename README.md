@@ -1,5 +1,19 @@
 # Tyson Foods (TSN) Equity Valuation Project
+## Quick Access
 
+- [Full Equity Valuation Report](reports/tyson_equity_investment_report.pdf)
+- [Excel Valuation Model](data/tyson_equity_valuation_model.xlsx)
+- [Python Valuation Summary Code](src/valuation_summary.py)
+- [Valuation Output Chart](outputs/valuation_summary.png)
+- [Project Notes and Resume Bullets](PROJECT_NOTES.md)
+
+## 10-Second Summary
+
+This project evaluates Tyson Foods (NYSE: TSN) using DCF valuation, WACC, CAPM, Gordon Growth Model, relative valuation, and risk analysis.
+
+The project estimated a target price of **$95.17** compared to a current price of **$61.24** at the time of analysis, resulting in a **Buy recommendation**.
+
+Key skills demonstrated include financial modeling, equity research, valuation analysis, Excel modeling, Python summary generation, and investment thesis writing.
 ## Project Overview
 
 This project evaluates **Tyson Foods, Inc. (NYSE: TSN)** using a combination of absolute valuation, relative valuation, and fundamental business analysis.
